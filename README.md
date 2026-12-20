@@ -1,4 +1,4 @@
-[![Muhammad Ayaz · Computer Vision and Multimodal AI](./research-banner.svg)](https://ayazkhan789.github.io/Muhammad-Ayaz/)
+[![Muhammad Ayaz · Fire and smoke segmentation, medical AI, and disaster response with vision-language models](./research-banner.svg)](https://ayazkhan789.github.io/Muhammad-Ayaz/)
 
 <p align="center">
   <a href="https://ayazkhan789.github.io/Muhammad-Ayaz/"><strong>Website</strong></a> &nbsp;·&nbsp;
@@ -8,12 +8,16 @@
   <a href="mailto:ayaz81878@gmail.com"><strong>Email</strong></a>
 </p>
 
-**Hi, I’m Ayaz! 👋** I’m an M.Eng. student and research assistant in the [Graphics Realization Lab (GRLab)](https://grlab.cau.ac.kr/) at [Chung-Ang University](https://www.cau.ac.kr/) in Seoul, South Korea. I study how to detect objects and segment them with fewer labels, and how vision-language models interpret disaster scenes and medical images.
+**Hi, I’m Ayaz! 👋** I’m an M.Eng. student and research assistant in the [Graphics Realization Lab (GRLab)](https://grlab.cau.ac.kr/) at [Chung-Ang University](https://www.cau.ac.kr/) in Seoul, South Korea. My research spans **medical AI**, **weakly supervised segmentation**, and **disaster response**. I study how vision-language models (VLMs) use visual evidence to answer medical questions and assess disaster scenes.
+
+## Master’s research · VLMs for disaster response
+
+**Can a model understand a disaster scene and still recommend the wrong response?** My thesis evaluates what a VLM sees in an image and how it applies a response policy to those observations.
 
 <details>
-<summary><strong>Master’s thesis</strong> · Separating perception from policy in disaster response</summary>
+<summary><strong>Explore the benchmark and thesis</strong></summary>
 
-When a model recommends the wrong response to a disaster, did it miss something in the image or misapply a response rule? My M.Eng. thesis explores how to evaluate these two steps separately using visual attributes.
+Imagine a photograph of a flooded street. A model might miss that water covers the road, or it might recognize the flooding and still apply the wrong response rule. My benchmark uses visual attributes to evaluate perception and policy reasoning separately.
 
 *Separating Perception from Policy: A Benchmark and Attribute-Based Vision-Language Framework for Disaster Response Assessment*
 
@@ -27,9 +31,18 @@ Before joining GRLab, I worked at the Digital Image Processing Laboratory at Isl
 
 | Research | Venue |
 | :--- | :--- |
+| **[MedVLM](https://doi.org/10.1109/MCE.2024.3522521)** · Medical image question answering and report generation on consumer devices | IEEE Consumer Electronics Magazine, 2025 |
 | **[BoXFire](https://doi.org/10.1016/j.aei.2026.104671)** · Learning fire and smoke masks from bounding boxes | Advanced Engineering Informatics, 2026 |
-| **[MedVLM](https://doi.org/10.1109/MCE.2024.3522521)** · Answering questions about medical images and generating reports on consumer devices | IEEE Consumer Electronics Magazine, 2025 |
 | **[Box-Supervised Fire and Smoke Segmentation in Real-World Scenarios](https://grlab.cau.ac.kr/?page_id=42)** | MITA 2025 · 🏆 [Best Paper Award](https://news.cau.ac.kr/cms/FR_CON/BoardView.do?BBS_SEQ=8874&BOARD_CATEGORY_NO=&BOARD_SEQ=1&CONTENTS_NO=&MENU_ID=10&P_TAB_NO=1&SITE_NO=5&TAB_NO=) |
+
+<details>
+<summary><strong>Explore MedVLM</strong> · From a medical image to a written answer</summary>
+
+MedVLM combines Florence-2 and LLaMA-2 using low-rank adaptation (LoRA). We evaluated how well it answers questions and writes reports based on X-rays, CT scans, and MRI scans. Radiologists rated 74% of the generated reports as high quality.
+
+[Read the paper on IEEE Xplore](https://ieeexplore.ieee.org/document/10816095) · [Citation on DBLP](https://dblp.org/rec/journals/cem/AyazMSKSE25)
+
+</details>
 
 <details>
 <summary><strong>Explore BoXFire</strong> · From bounding boxes to segmentation masks</summary>
@@ -39,6 +52,14 @@ Drawing a rectangle around smoke is easier than tracing its edges. BoXFire uses 
 [Project repository](https://github.com/ayazkhan789/BoxFire) · [Compare predictions](https://github.com/ayazkhan789/BoxFire/blob/main/comaparsion_image.png) · [View the architecture](https://github.com/ayazkhan789/BoxFire/blob/main/boxfire.png) · [Browse example scenes](https://github.com/ayazkhan789/BoxFire/blob/main/View2.png)
 
 </details>
+
+## Co-authored papers and preprints
+
+| Research | Venue |
+| :--- | :--- |
+| **[Medical Question Answering](https://doi.org/10.1016/j.cmpb.2026.109541)** · A survey of how multimodal models and LLMs answer medical questions | Computer Methods and Programs in Biomedicine, 2026 |
+| **[Privacy-Preserving Action Recognition](https://arxiv.org/abs/2608.04501)** · How video models can recognize actions while protecting identity | arXiv preprint, 2026 |
+| **[WVES](https://doi.org/10.1109/ICTechED69022.2026.11682833)** · Combining predictions from multiple models to assess student mental health | ICTechED 2026 |
 
 [All publications and preprints →](https://ayazkhan789.github.io/Muhammad-Ayaz/publications/)
 
@@ -68,4 +89,4 @@ Drawing a rectangle around smoke is easier than tracing its edges. BoXFire uses 
   <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg" width="34" height="34" alt="Git" title="Git"></a>
 </p>
 
-I’m happy to discuss weak supervision, visual reasoning, or research collaborations. [ayaz81878@gmail.com](mailto:ayaz81878@gmail.com)
+I’m happy to discuss research collaborations in computer vision, medical AI, and multimodal reasoning. [ayaz81878@gmail.com](mailto:ayaz81878@gmail.com)
