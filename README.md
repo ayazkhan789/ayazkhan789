@@ -1,4 +1,4 @@
-[![Muhammad Ayaz · Fire and smoke segmentation, medical AI, and disaster response with vision-language models](./research-banner.svg)](https://ayazkhan789.github.io/Muhammad-Ayaz/)
+[![Muhammad Ayaz · Fire and smoke segmentation, medical AI, and disaster response with vision-language models](./research-areas.svg)](https://ayazkhan789.github.io/Muhammad-Ayaz/)
 
 <p align="center">
   <a href="https://ayazkhan789.github.io/Muhammad-Ayaz/"><strong>Website</strong></a> &nbsp;·&nbsp;
