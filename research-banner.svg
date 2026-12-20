@@ -1,0 +1,68 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1120" height="254" viewBox="0 0 1120 254" role="img" aria-labelledby="title description">
+  <title id="title">Muhammad Ayaz · Computer Vision and Multimodal AI</title>
+  <desc id="description">A stylized mountain forest at dusk. Bounding boxes and contours trace fire and smoke above the tree line.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".12">
+      <stop stop-color="#081826"/><stop offset=".46" stop-color="#102b42"/><stop offset="1" stop-color="#126676"/>
+    </linearGradient>
+    <linearGradient id="smoke" x1=".15" y1="1" x2=".9" y2="0">
+      <stop stop-color="#91d9cd" stop-opacity=".14"/><stop offset="1" stop-color="#b5ede2" stop-opacity=".62"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2=".15" y2="0">
+      <stop stop-color="#ff984b"/><stop offset=".8" stop-color="#fa533c"/><stop offset="1" stop-color="#ff8755"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff6336" stop-opacity=".6"/><stop offset="1" stop-color="#c64837" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.3" fill="#8ce7e1" opacity=".24"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="254" rx="20"/></clipPath>
+    <path id="pine" d="M0 0l-7 16 4-2-9 14 6-2-10 14 8-3-13 18 18-4v10h6V51l18 4-13-18 8 3-10-14 6 2-9-14 4 2Z"/>
+    <g id="grove">
+      <use xlink:href="#pine" x="18" y="8"/><use xlink:href="#pine" x="50" y="0"/><use xlink:href="#pine" x="77" y="13"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="254" fill="url(#sky)"/>
+    <path d="M470 0H1120V254H470Z" fill="url(#dots)"/>
+    <circle cx="864" cy="161" r="181" fill="none" stroke="#83e6dd" opacity=".15"/>
+    <circle cx="864" cy="161" r="154" fill="none" stroke="#83e6dd" opacity=".23" stroke-dasharray="2 6"/>
+    <path fill="#377b86" d="M485 230 595 172 619 175 693 110 726 123 748 111 864 174 964 109 1001 121 1077 65 1120 97V254H460Z"/>
+    <path fill="#75b3b3" d="m620 174 73-64 33 13 22-12 47 26-48-14-21 14-31-14-17 20-4-8Z M1001 121l76-56 43 32v16l-39-31-1 13-15-4-16 14 2-9Z"/>
+    <path fill="#1c5364" d="M410 254 514 214 555 211 677 145 724 168 771 144 862 193 963 132 1002 148 1089 106 1120 119V254Z"/>
+    <path fill="#103849" d="M320 254 468 238 544 218 605 186 668 191 721 167 836 209 932 193 999 157 1120 133V254Z"/>
+    <g fill="#0e3646">
+      <use xlink:href="#grove" transform="translate(557 176) scale(.64)"/><use xlink:href="#grove" transform="translate(611 163) scale(.66)"/>
+      <use xlink:href="#grove" transform="translate(665 165) scale(.71)"/><use xlink:href="#grove" transform="translate(723 177) scale(.64)"/>
+      <use xlink:href="#grove" transform="translate(939 163) scale(.63)"/><use xlink:href="#grove" transform="translate(991 145) scale(.82)"/>
+      <use xlink:href="#grove" transform="translate(1061 120) scale(1.12)"/>
+    </g>
+    <ellipse cx="842" cy="203" rx="176" ry="122" fill="url(#glow)"/>
+    <path fill="url(#smoke)" stroke="#8fdfd2" stroke-width="1.7" d="M830 133C793 108 833 93 857 97 846 83 861 64 880 68 876 42 918 35 934 49 947 22 986 17 1006 46 1039 26 1066 52 1057 70 1033 56 1024 92 992 78 999 93 971 99 950 83 942 104 910 91 899 105 881 127 852 104 845 140Z"/>
+    <path d="M842 122Q855 104 877 104C862 84 896 76 906 89 896 56 938 57 944 69 960 47 991 62 1013 54" fill="none" stroke="#b5f6ea" stroke-width="2" opacity=".7"/>
+    <path fill="url(#flame)" stroke="#ffb069" stroke-width="2" d="M808 213Q780 190 796 157 797 171 811 173C805 142 842 123 830 104 873 128 845 155 870 165Q886 151 878 136C922 180 884 206 874 212Z"/>
+    <path fill="#ffbc49" d="M812 212Q797 197 811 179L822 190C820 169 844 159 840 138 863 156 850 172 867 185L879 166Q889 193 868 213Z"/>
+    <path fill="#fff4b3" d="M827 212C817 195 841 189 837 171 852 180 846 193 857 194L865 187Q868 198 858 212Z"/>
+    <path d="M817 113l-5 9m70 0 4-9m-92 29-5-5m83 6-2-8m-56 15-2-4" fill="none" stroke="#ffc170" stroke-width="3" stroke-linecap="round"/>
+    <path d="M305 254Q592 224 696 207L762 212 827 203 875 210 987 184 1120 172V254Z" fill="#081e2b"/>
+    <g fill="#081e2b">
+      <use xlink:href="#grove" transform="translate(514 203) scale(.73)"/><use xlink:href="#grove" transform="translate(573 183) scale(1.22)"/>
+      <use xlink:href="#grove" transform="translate(669 157) scale(1.27)"/><use xlink:href="#grove" transform="translate(742 186) scale(.7)"/>
+      <use xlink:href="#grove" transform="translate(876 178) scale(.72)"/><use xlink:href="#grove" transform="translate(930 145) scale(1.15)"/>
+      <use xlink:href="#grove" transform="translate(1011 106) scale(1.8)"/>
+    </g>
+    <g fill="none" stroke-width="2">
+      <rect x="779" y="96" width="130" height="124" rx="3" stroke="#ffad64" stroke-dasharray="6 5"/>
+      <rect x="853" y="19" width="218" height="94" rx="3" stroke="#8bf1df" stroke-dasharray="6 5"/>
+    </g>
+    <g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="bold" fill="#081e2b">
+      <rect x="778" y="73" width="59" height="24" rx="3" fill="#ffad64"/><text x="788" y="90">fire</text>
+      <rect x="1002" y="18" width="70" height="24" rx="3" fill="#8bf1df"/><text x="1013" y="35">smoke</text>
+    </g>
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <text x="51" y="126" fill="#f1fbff" font-size="64" font-weight="700" letter-spacing="-2">Muhammad Ayaz</text>
+      <text x="55" y="175" fill="#93f1e0" font-size="27" font-weight="500">Computer Vision  ·  Multimodal AI</text>
+    </g>
+  </g>
+</svg>
